@@ -26,12 +26,10 @@ const Message = mongoose.model("Message", MessageSchema);
 
 const io = new Server(server, {
   cors: {
-    // This allows the frontend to connect from local OR your future deployed URL
-    origin: ["http://localhost:3000", process.env.FRONTEND_URL],
+    origin: "*", // This allows connections from any URL for now
     methods: ["GET", "POST"],
   },
 });
-
 io.on("connection", (socket) => {
   socket.on("join_room", async (room) => {
     socket.join(room);
