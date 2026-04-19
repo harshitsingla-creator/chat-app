@@ -1,0 +1,142 @@
+.App {
+  width: 100vw;
+  height: 100vh;
+  background: #e5ddd5; /* Classic chat background color */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Login Container */
+.joinChatContainer {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.joinChatContainer input {
+  width: 250px;
+  height: 45px;
+  margin: 10px;
+  border: 2px solid #263238;
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.joinChatContainer button {
+  width: 275px;
+  height: 50px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
+  background: #43a047;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Chat Window */
+.chat-window {
+  width: 350px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.chat-header {
+  height: 60px;
+  background: #075e54;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 20px;
+}
+
+.chat-body {
+  flex: 1;
+  background: #e5ddd5;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Message Bubbles */
+.message {
+  height: auto;
+  padding: 5px;
+  display: flex;
+}
+
+.message-content {
+  max-width: 75%;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  position: relative;
+}
+
+/* Left side messages */
+.other {
+  justify-content: flex-start;
+}
+.other .message-content {
+  background-color: #fff;
+  color: #000;
+}
+
+/* Right side messages (Yours) */
+.you {
+  justify-content: flex-end;
+}
+.you .message-content {
+  background-color: #dcf8c6;
+  color: #000;
+}
+
+.message-meta {
+  display: flex;
+  font-size: 10px;
+  color: #888;
+  margin-top: 5px;
+}
+
+.you .message-meta {
+  justify-content: flex-end;
+}
+
+/* Footer */
+.chat-footer {
+  height: 50px;
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.chat-footer input {
+  flex: 85%;
+  border: none;
+  padding: 0 15px;
+  outline: none;
+}
+
+.chat-footer button {
+  flex: 15%;
+  border: none;
+  background: white;
+  color: #075e54;
+  font-size: 25px;
+  cursor: pointer;
+}
